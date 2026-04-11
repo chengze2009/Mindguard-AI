@@ -17,7 +17,7 @@
 4. 若提示“无法验证开发者”，请前往 **系统设置 -> 隐私与安全性**，点击底部的 **“仍要打开”**。
 
 ### 对于开发者
-1. 克隆仓库：`git clone https://github.com/你的用户名/mindguard.git`
+1. 克隆仓库：`git clone https://github.com/chengze2009/Mindguard-AI
 2. 创建虚拟环境：`python3.12 -m venv venv`
 3. 激活环境：`source venv/bin/activate`
 4. 安装依赖：`pip install -r requirements.txt`
